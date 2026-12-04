@@ -78,7 +78,7 @@ I write about the process on [dhpie.com](https://dhpie.com).
 <sub>Public upstream PRs updated in the last 7 days · refreshed every 8 hours</sub>
 
 <!-- upstream:start -->
-<sub>10 PRs · 10 open</sub>
+<sub>9 PRs · 9 open</sub>
 
 | Status | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
@@ -91,7 +91,6 @@ I write about the process on [dhpie.com](https://dhpie.com).
 | `open` | **[cloudflare/security-audit-skill#83](https://github.com/cloudflare/security-audit-skill/pull/83)** — docs: align completion gates and carried record validation | 2026-12-02 |
 | `open` | **[cloudflare/security-audit-skill#74](https://github.com/cloudflare/security-audit-skill/pull/74)** — feat: model shared validation blockers in findings | 2026-12-02 |
 | `open` | **[cloudflare/security-audit-skill#65](https://github.com/cloudflare/security-audit-skill/pull/65)** — docs: explain ZIP packaging for Claude app Skills upload | 2026-12-02 |
-| `open` | **[CherryHQ/cherry-studio#20353](https://github.com/CherryHQ/cherry-studio/pull/20353)** — fix(ai-runtime): clamp agent output token limit | 2026-11-27 |
 <!-- upstream:end -->
 
 <details>
@@ -133,7 +132,7 @@ I write about the process on [dhpie.com](https://dhpie.com).
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-04 11:08:47 UTC · Commit hours: 2026-12-04 11:08:47 UTC · Reactions: 2026-12-04 11:08:47 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-04 22:05:28 UTC · Commit hours: 2026-12-04 22:05:28 UTC · Reactions: 2026-12-04 22:05:28 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
