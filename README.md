@@ -33,8 +33,8 @@ I write about the process on [dhpie.com](https://dhpie.com).
 <sub>Recently pushed public projects · forks excluded</sub>
 
 <!-- workbench:start -->
-- **[dan-skills](https://github.com/Dante-dan/dan-skills)** — Public TypeScript project.
 - **[pi-agent-book](https://github.com/Dante-dan/pi-agent-book)** — 《Pi Agent从入门到精通》：面向零基础的中文开源书，基于源码拆解上下文、记忆、工具、扩展与持续进化，附可复现实验。
+- **[dan-skills](https://github.com/Dante-dan/dan-skills)** — Public TypeScript project.
 - **[web-regression-testing](https://github.com/Dante-dan/web-regression-testing)** — Regression Testing Tools By Puppeteer
 <!-- workbench:end -->
 
@@ -134,7 +134,7 @@ I write about the process on [dhpie.com](https://dhpie.com).
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-09 21:27:46 UTC · Commit hours: 2026-12-09 21:27:46 UTC · Reactions: 2026-12-09 21:27:46 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-10 10:34:06 UTC · Commit hours: 2026-12-10 10:34:06 UTC · Reactions: 2026-12-10 10:34:06 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
