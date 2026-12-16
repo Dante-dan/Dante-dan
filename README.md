@@ -78,10 +78,12 @@ I write about the process on [dhpie.com](https://dhpie.com).
 <sub>Public upstream PRs updated in the last 7 days · refreshed every 8 hours</sub>
 
 <!-- upstream:start -->
-<sub>23 PRs · 21 open · 2 merged</sub>
+<sub>25 PRs · 23 open · 2 merged</sub>
 
 | Status | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| `open` | **[makecindy/cindy#4297](https://github.com/makecindy/cindy/pull/4297)** — fix(desktop): render automation settings before status probes | 2026-12-16 |
+| `open` | **[makecindy/cindy#4377](https://github.com/makecindy/cindy/pull/4377)** — fix(codex): preserve compacted turn recovery after disconnect | 2026-12-16 |
 | `open` | **[CherryHQ/cherry-studio#21355](https://github.com/CherryHQ/cherry-studio/pull/21355)** — feat(web-search): choose search and fetch providers per assistant | 2026-12-15 |
 | `open` | **[CherryHQ/cherry-studio#20434](https://github.com/CherryHQ/cherry-studio/pull/20434)** — fix(ai): stabilize OpenRouter session routing | 2026-12-15 |
 | `merged` | **[cloudflare/security-audit-skill#82](https://github.com/cloudflare/security-audit-skill/pull/82)** — fix: allow artifact sharing within an archived attempt | 2026-12-14 |
@@ -146,7 +148,7 @@ I write about the process on [dhpie.com](https://dhpie.com).
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-16 07:04:56 UTC · Commit hours: 2026-12-16 07:04:56 UTC · Reactions: 2026-12-16 07:04:56 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-16 22:16:38 UTC · Commit hours: 2026-12-16 22:16:38 UTC · Reactions: 2026-12-16 22:16:38 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
