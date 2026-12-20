@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Public contributions, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 91, Total Commits  (last year) : 453, Total PRs: 350, Total Issues: 26, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 91, Total Commits  (last year) : 453, Total PRs: 350, Total Issues: 26, Contributed to (last year): 24</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >25</text>
+      >24</text>
     </g>
   </g>
     </svg>
