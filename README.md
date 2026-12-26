@@ -113,8 +113,8 @@ I write about the process on [dhpie.com](https://dhpie.com).
 ### `~/telemetry`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-dark-271c06cd1ebd08dc.svg" />
-  <img src="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-light-636b529157673477.svg" alt="Public GitHub contribution totals" width="390" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-dark-d15ca40066053544.svg" />
+  <img src="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-light-b328b55925affffa.svg" alt="Public GitHub contribution totals" width="390" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/time-dark-cbefa85808b80802.svg" />
@@ -126,7 +126,7 @@ I write about the process on [dhpie.com](https://dhpie.com).
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-26 13:31:17 UTC · Commit hours: 2026-12-26 13:31:17 UTC · Reactions: 2026-12-26 13:31:17 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-26 18:59:30 UTC · Commit hours: 2026-12-26 18:59:30 UTC · Reactions: 2026-12-26 18:59:30 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
