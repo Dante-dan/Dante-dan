@@ -78,10 +78,11 @@ I write about the process on [dhpie.com](https://dhpie.com).
 <sub>Public upstream PRs updated in the last 7 days · refreshed every 8 hours</sub>
 
 <!-- upstream:start -->
-<sub>5 PRs · 3 open · 2 merged</sub>
+<sub>6 PRs · 4 open · 2 merged</sub>
 
 | Status | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| `open` | **[farion1231/cc-switch#8800](https://github.com/farion1231/cc-switch/pull/8800)** — fix(codex): preserve image tool discovery through local routing | 2026-12-28 |
 | `merged` | **[code-yeongyu/oh-my-openagent#9621](https://github.com/code-yeongyu/oh-my-openagent/pull/9621)** — fix(task): settle idle host child admission errors | 2026-12-27 |
 | `merged` | **[code-yeongyu/oh-my-openagent#10138](https://github.com/code-yeongyu/oh-my-openagent/pull/10138)** — docs(install): explain npm package-name bin conflicts | 2026-12-26 |
 | `open` | **[farion1231/cc-switch#8642](https://github.com/farion1231/cc-switch/pull/8642)** — fix(usage): use Chinese units for compact token counts | 2026-12-26 |
@@ -127,7 +128,7 @@ No public conversations in the last 30 days.
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-27 19:00:47 UTC · Commit hours: 2026-12-27 19:00:47 UTC · Reactions: 2026-12-27 19:00:47 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-28 02:15:53 UTC · Commit hours: 2026-12-28 02:15:53 UTC · Reactions: 2026-12-28 02:15:53 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
