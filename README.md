@@ -78,7 +78,7 @@ I write about the process on [dhpie.com](https://dhpie.com).
 <sub>Public upstream PRs updated in the last 7 days · refreshed every 8 hours</sub>
 
 <!-- upstream:start -->
-<sub>7 PRs · 4 open · 3 merged</sub>
+<sub>6 PRs · 3 open · 3 merged</sub>
 
 | Status | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
@@ -88,7 +88,6 @@ I write about the process on [dhpie.com](https://dhpie.com).
 | `merged` | **[code-yeongyu/oh-my-openagent#10138](https://github.com/code-yeongyu/oh-my-openagent/pull/10138)** — docs(install): explain npm package-name bin conflicts | 2026-12-26 |
 | `open` | **[farion1231/cc-switch#8642](https://github.com/farion1231/cc-switch/pull/8642)** — fix(usage): use Chinese units for compact token counts | 2026-12-26 |
 | `open` | **[alibaba/open-code-review#1797](https://github.com/alibaba/open-code-review/pull/1797)** — feat(telemetry): expose per-attempt LLM HTTP spans | 2026-12-24 |
-| `open` | **[makecindy/cindy#4551](https://github.com/makecindy/cindy/pull/4551)** — fix(desktop): acknowledge opened background tasks | 2026-12-23 |
 <!-- upstream:end -->
 
 <details>
@@ -129,7 +128,7 @@ No public conversations in the last 30 days.
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-30 14:36:06 UTC · Commit hours: 2026-12-30 14:36:06 UTC · Reactions: 2026-12-30 14:36:06 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-31 02:52:39 UTC · Commit hours: 2026-12-31 02:52:39 UTC · Reactions: 2026-12-31 02:52:39 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
