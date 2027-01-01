@@ -114,8 +114,8 @@ No public conversations in the last 30 days.
 ### `~/telemetry`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-dark-e33b5e1683785107.svg" />
-  <img src="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-light-9b50f404c64d7b3e.svg" alt="Public GitHub contribution totals" width="390" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-dark-add65ee1755c894d.svg" />
+  <img src="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/stats-light-038e05ceb2211f39.svg" alt="Public GitHub contribution totals" width="390" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dante-dan/Dante-dan/main/assets/telemetry/time-dark-90399d5f836befa0.svg" />
@@ -127,7 +127,7 @@ No public conversations in the last 30 days.
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2026-12-31 14:46:47 UTC · Commit hours: 2026-12-31 14:46:47 UTC · Reactions: 2026-12-31 14:46:47 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2027-01-01 02:57:38 UTC · Commit hours: 2027-01-01 02:57:38 UTC · Reactions: 2027-01-01 02:57:38 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
