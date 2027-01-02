@@ -78,10 +78,11 @@ I write about the process on [dhpie.com](https://dhpie.com).
 <sub>Public upstream PRs updated in the last 7 days · refreshed every 8 hours</sub>
 
 <!-- upstream:start -->
-<sub>5 PRs · 1 open · 4 merged</sub>
+<sub>6 PRs · 2 open · 4 merged</sub>
 
 | Status | Pull request | Updated (UTC) |
 | :--- | :--- | :--- |
+| `open` | **[farion1231/cc-switch#8156](https://github.com/farion1231/cc-switch/pull/8156)** — fix(codex): reject unsupported encrypted agent tasks in chat conversion | 2027-01-02 |
 | `merged` | **[farion1231/cc-switch#8642](https://github.com/farion1231/cc-switch/pull/8642)** — fix(usage): use Chinese units for compact token counts | 2027-01-01 |
 | `open` | **[CherryHQ/cherry-studio#21355](https://github.com/CherryHQ/cherry-studio/pull/21355)** — feat(web-search): choose search and fetch providers per assistant | 2026-12-29 |
 | `merged` | **[farion1231/cc-switch#8800](https://github.com/farion1231/cc-switch/pull/8800)** — fix(codex): preserve image tool discovery through local routing | 2026-12-28 |
@@ -127,7 +128,7 @@ No public conversations in the last 30 days.
 
 
 <!-- telemetry-refresh:start -->
-<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2027-01-02 02:47:45 UTC · Commit hours: 2027-01-02 02:47:45 UTC · Reactions: 2027-01-02 02:47:45 UTC</sub>
+<sub>Fetched every 8 hours · last successful fetch<br>Totals: 2027-01-02 13:57:31 UTC · Commit hours: 2027-01-02 13:57:31 UTC · Reactions: 2027-01-02 13:57:31 UTC</sub>
 <!-- telemetry-refresh:end -->
 
 ### `~/arcade`
